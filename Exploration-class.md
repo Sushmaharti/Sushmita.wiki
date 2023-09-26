@@ -1,1 +1,1 @@
-Engineering exploration classes 
+# Exploration class for 1 year students
