@@ -1,1 +1,2 @@
-# Exploration class for 1 year students
+ # Exploration class for 1 year students
+##  Team
