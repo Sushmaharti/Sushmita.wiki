@@ -1,3 +1,8 @@
- # Exploration class for 1 year students
-##  Team members
-###  A, B, S, S
+#1.HEADING 
+    |SI.no|NAME|DIVISION|
+    |-----|----|--------|
+    |name|division|
+    |sushma|B division|
+
+
+##   Introduction of Exploration
